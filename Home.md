@@ -22,4 +22,4 @@ Folders. And nothing else but folders.
 * Itself, other filing folders
 * Players
 
-See the FAQ for more details and questions.
+See the [FAQ](https://github.com/bafomdad/realfilingcabinet/wiki/FAQ) for more details and questions.
