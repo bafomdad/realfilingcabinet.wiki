@@ -7,4 +7,8 @@
 
 One filing cabinet will be able to hold up to 8 filing folders. They can be broken with any effective pickaxe tool, and they will retain their contents when broken.
 
+Filing cabinet when open:
+
+<img src="http://i.imgur.com/pA3Txyj.png" />
+
 Filing cabinets can be upgraded. See more about upgrades here.
