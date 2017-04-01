@@ -44,4 +44,4 @@ By default, this filing cabinet entity will try to pick up any items or blocks d
 * **Mob Upgrade**: Will run around and try to eat whatever mobs it can store into itself.
 * **Fluid Upgrade**: Will try to slurp up whatever fluids it can store when it is within range.
 
-When idle, the filing cabinet will return to where it was spawned, if it is too far away from it. If the filing cabinet was locked before the life upgrade was applied, it will instead follow the owner around.
+When idle, the filing cabinet will return to where it was spawned, if it is too far away from it. If the filing cabinet was locked before the life upgrade was applied, it will instead follow the owner around. If one wants to turn them back into regular filing cabinet blocks, use a magnifying glass, and with it in your hand, crouch and leftclick/punch them. If they have an upgrade installed, it will remove that upgrade. Do it once more to really turn them back into a block.
