@@ -14,3 +14,5 @@
 * [White-out Tape](https://github.com/bafomdad/realfilingcabinet/wiki/Whiteout-Tape)
 ### Integration
 * [Botania](https://github.com/bafomdad/realfilingcabinet/wiki/Botania)
+* [Ender IO](https://github.com/bafomdad/realfilingcabinet/wiki/Ender-IO)
+* [The One Probe](https://github.com/bafomdad/realfilingcabinet/wiki/The-One-Probe)
