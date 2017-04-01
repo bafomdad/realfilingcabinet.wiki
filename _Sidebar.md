@@ -1,7 +1,8 @@
 ### Real Filing Cabinet  
 * [Home](https://github.com/bafomdad/realfilingcabinet/wiki)
+* [FAQ](https://github.com/bafomdad/realfilingcabinet/wiki/FAQ)
 * [Getting Started](https://github.com/bafomdad/realfilingcabinet/wiki/Getting-Started)
-* [Changelogs](https://github.com/bafomdad/realfilingcabinet/wiki/Changelogs)
+* [Change Logs](https://github.com/bafomdad/realfilingcabinet/wiki/Changelogs)
 ### Blocks
 * [Filing Cabinet](https://github.com/bafomdad/realfilingcabinet/wiki/Filing-Cabinet)
 ### Items
