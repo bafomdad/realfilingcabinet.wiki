@@ -12,9 +12,11 @@ There are two different ways to have a mana cabinet, differing on the minecraft 
 **For 1.10.2:**
 
 <img src="http://i.imgur.com/LwNrnPo.png" />
+
 Craft a Mana Upgrade and upgrade any filing cabinets with it.
 
 **For 1.11.2:**
 
 <img src="http://i.imgur.com/uPrWfKU.png" />
+
 Just craft a mana cabinet using this recipe.
