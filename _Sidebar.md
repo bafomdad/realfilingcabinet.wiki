@@ -1,8 +1,16 @@
 ### Real Filing Cabinet  
-
 * [Home](https://github.com/bafomdad/realfilingcabinet/wiki)
+* [Getting Started](https://github.com/bafomdad/realfilingcabinet/wiki/Getting-Started)
 * [Changelogs](https://github.com/bafomdad/realfilingcabinet/wiki/Changelogs)
-
-### Items
-
 ### Blocks
+* [Filing Cabinet](https://github.com/bafomdad/realfilingcabinet/wiki/Filing-Cabinet)
+### Items
+* [Filing Folders](https://github.com/bafomdad/realfilingcabinet/wiki/Filing-Folders)
+* [Magnifying Glass](https://github.com/bafomdad/realfilingcabinet/wiki/Magnifying-Glass)
+* [Filter](https://github.com/bafomdad/realfilingcabinet/wiki/Filter)
+* [Keys](https://github.com/bafomdad/realfilingcabinet/wiki/Keys)
+* [Mystery Folder](https://github.com/bafomdad/realfilingcabinet/wiki/Mystery-Folder)
+* [Upgrades](https://github.com/bafomdad/realfilingcabinet/wiki/Upgrades)
+* [White-out Tape](https://github.com/bafomdad/realfilingcabinet/wiki/Whiteout-Tape)
+### Integration
+* [Botania](https://github.com/bafomdad/realfilingcabinet/wiki/Botania)
