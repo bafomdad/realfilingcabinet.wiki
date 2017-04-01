@@ -31,6 +31,8 @@ There is also a toggle in the folder's tooltip. When Ignore NBT is OFF, it will 
 
 These folders will simply store any mob you right-click on with, making them useful for moving a large amount of mobs or animals any distance. They will not store boss mobs or babies (with the exception of baby zombies), and they will not retain any extra NBT data the mobs may have.
 
+You can add mobs you don't want picked up by the mob folders to a blacklist in the mod's config file.
+
 ### Fluid Folders:
 <img src="http://i.imgur.com/4Pgnqpp.png" />
 
