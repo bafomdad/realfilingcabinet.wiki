@@ -1,7 +1,7 @@
 # What you need:
 
-* 1 Filing Cabinet
-* Some Filing Folders
+* 1 [Filing Cabinet](https://github.com/bafomdad/realfilingcabinet/wiki/Filing-Cabinet)
+* Some [Filing Folders](https://github.com/bafomdad/realfilingcabinet/wiki/Filing-Folders)
 * 1 Item Frame
 
 # The setup:
