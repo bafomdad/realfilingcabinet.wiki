@@ -18,8 +18,8 @@ Folders. And nothing else but folders.
 
 **What can it _not_ store?**
 
-Power. E.G: RF/Tesla/Forge Units and whatever else.
+* Power. E.G: RF/Tesla/Forge Units and whatever else.
+* Itself, other filing folders
+* Players
 
-**How many folders can a filing cabinet store and how much can we store in filing folders?**
-
-You can store up to 8 filing folders in each cabinet, and the filing folders can hold A LOT of any one item/block/fluid/mob.
+See the FAQ for more details and questions.
