@@ -5,3 +5,42 @@ Upgrades are items you can apply to your filing cabinets. With the exception of 
 <img src="http://i.imgur.com/VoKOwm4.png" width="64" height="64" />
 
 Creative upgrades are uncraftable upgrades obtainable only in creative mode. When one is applied, they allow one to have infinite extraction from the folders without their quantity depleting over time.
+
+### Crafting Upgrade:
+<img src="http://i.imgur.com/LXUSr1p.png" />
+
+With a crafting upgrade applied, the filing cabinet will try to autocraft whatever item is placed in the item frame, as long as the folders stored in it have the materials for it. The autocrafting happens only when it's manually extracted. Automatic extraction is not possible with the upgrade, but autoinsertion will always be possible.
+
+### Ender Upgrade:
+<img src="http://i.imgur.com/W1P4eSl.png" />
+
+When this upgrade is applied, any folders you take out of the filing cabinet will be a Ender Folder, which will automatically sync its contents to the filing cabinet it came from.
+
+### Oredict Upgrade:
+<img src="http://i.imgur.com/8OZFudv.png" />
+
+With this upgrade applied, the filing cabinet will take on oredict capabilities, storing anything that matches the oredictionary name in the folders, if possible. E.G, being able to store copper ingots of different mods in one folder, spruce wood planks in oak wood planks, and so forth. The reverse is true for extraction: If you have just oak wood in storage and you have birch wood set as the filter, you can extract birch wood.
+
+### Mob Upgrade:
+<img src="http://i.imgur.com/bxOudPE.png" />
+
+Once this upgrade is applied, any mobs that collides with the filing cabinet will be sucked into the folder that can hold that mob, if any exists.
+
+### Fluid Upgrade:
+<img src="http://i.imgur.com/b6ZSRZM.png" />
+
+Giving the filing cabinet this upgrade allows it to have fluid storage capabilities for the fluid folders it can hold. Any fluid pipes or tanks that interacts with it can insert fluids whenever possible. Both manual and automatic fluid extraction is only possible with a filter. The filter is just an item frame with a bucket of the fluid you want to extract from inside the item frame. From there, automatic fluid extraction is possible, and you can fill empty buckets with the fluid by leftclicking the filing cabinet with them.
+
+<img src="https://i.imgur.com/DRZbpIN.png" />
+
+### Life Upgrade:
+<img src="http://i.imgur.com/QnN3oIo.png" />
+
+Feeding the filing cabinet this life upgrade will give it autonomous life. That is, a filing cabinet that can stand on its own feet:
+<img src="https://i.imgur.com/24TzRsJ.png" />
+
+By default, this filing cabinet entity will try to pick up any items or blocks dropped on the ground and store them if they are within range. After the life upgrade is applied, you can apply any of the two upgrades available to it:
+* **Mob Upgrade**: Will run around and try to eat whatever mobs it can store into itself.
+* **Fluid Upgrade**: Will try to slurp up whatever fluids it can store when it is within range.
+
+When idle, the filing cabinet will return to where it was spawned, if it is too far away from it. If the filing cabinet was locked before the life upgrade was applied, it will instead follow the owner around.
