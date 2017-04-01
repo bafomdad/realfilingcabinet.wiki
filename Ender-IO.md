@@ -1,0 +1,1 @@
+This mod sends a IMC message to Ender IO, telling them to blacklist the soul vial from bottling up its cabinet entities for use in a powered spawner.
