@@ -37,6 +37,7 @@ Giving the filing cabinet this upgrade allows it to have fluid storage capabilit
 <img src="http://i.imgur.com/QnN3oIo.png" />
 
 Feeding the filing cabinet this life upgrade will give it autonomous life. That is, a filing cabinet that can stand on its own feet:
+
 <img src="https://i.imgur.com/24TzRsJ.png" />
 
 By default, this filing cabinet entity will try to pick up any items or blocks dropped on the ground and store them if they are within range. After the life upgrade is applied, you can apply any of the two upgrades available to it:
