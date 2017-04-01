@@ -1,6 +1,15 @@
 # The Item(s):
 There are a few different types of folders on this list, but what they all have in common is that they can store whatever they can store in _VERY_ large quantities. Additionally, any folders that can deal with items or blocks will automatically store the items or blocks that you pick up (Toggleable in the configs).
 
+Extracting items from a folder in the crafting window:
+
+<img src="http://i.imgur.com/Xuiu3gm.png" />
+
+
+Combining two folders that holds the same thing together:
+
+<img src="http://i.imgur.com/C9TRCHg.png" />
+
 ### Normal Folders:
 <img src="http://i.imgur.com/Mo5eD7D.png" />
 
@@ -10,6 +19,10 @@ These folders can take in your regular items or blocks, as long as the items or 
 <img src="http://i.imgur.com/Xzi5xSH.png" />
 
 These folders are different from the normal ones in that they _can_ take in tools or items that can take durability damage. They will allow you to store damaged tools in them. As a bonus, they can automatically shapelessly repair any items stored in them (E.G, one iron shovel with 13 uses left on it will get combined with another iron shovel with 56 uses left on it, making a more complete shovel). Good for all the damaged bows that drops from skeletons in your run of the mill mob grinder. Must be crafted with an undamaged tool/item first.
+
+Showing the contents of a durability folder - there are 11 Golden Swords and one damaged sword with 11 uses left on it:
+
+<img src="http://i.imgur.com/vTbCWnG.jpg" />
 
 There is also a toggle in the folder's tooltip. When Ignore NBT is OFF, it will ignore any extra NBT data tools may contain, like enchantments, and just store it anyway. When it is OFF, it will respect the NBT data and will not store them. Right-click with the folder to toggle the mode.
 
