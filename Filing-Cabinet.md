@@ -11,4 +11,6 @@ Filing cabinet when open:
 
 <img src="http://i.imgur.com/pA3Txyj.png" />
 
-Filing cabinets can be upgraded. See more about upgrades here.
+Filing cabinets can be upgraded. See more about upgrades [here](https://github.com/bafomdad/realfilingcabinet/wiki/Upgrades).
+
+Additionally, you can also lock your cabinets with [keys](https://github.com/bafomdad/realfilingcabinet/wiki/Keys).
