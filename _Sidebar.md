@@ -17,3 +17,4 @@
 * [Botania](https://github.com/bafomdad/realfilingcabinet/wiki/Botania)
 * [Ender IO](https://github.com/bafomdad/realfilingcabinet/wiki/Ender-IO)
 * [The One Probe](https://github.com/bafomdad/realfilingcabinet/wiki/The-One-Probe)
+* [Thaumcraft](https://github.com/bafomdad/realfilingcabinet/wiki/Thaumcraft)
