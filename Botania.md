@@ -9,13 +9,13 @@ Mana Folders act like Botania's Band of Mana or Mana Tablets. They can store man
 ### Mana Cabinet:
 There are two different ways to have a mana cabinet, differing on the minecraft version installed:
 
-**For 1.10.2:**
+**For 1.10.2 before mod version 1.4:**
 
 <img src="http://i.imgur.com/LwNrnPo.png" />
 
 Craft a Mana Upgrade and upgrade any filing cabinets with it.
 
-**For 1.11.2:**
+**For 1.11.2 and onwards:**
 
 <img src="http://i.imgur.com/uPrWfKU.png" />
 
