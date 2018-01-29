@@ -13,9 +13,11 @@ Aspect Cabinets can store Aspect Folders, making it the only way to extract and 
 
 ### Recipes:
 
-Aspect Folder:
+**Aspect Folder:**
+
 <img src="https://i.imgur.com/mQnRD7I.png" />
 
-Aspect Cabinet:
+**Aspect Cabinet:**
+
 <img src="https://i.imgur.com/ONiOQEx.png" />
 Note: Takes any oredictionaried logs here, not just Birch.
