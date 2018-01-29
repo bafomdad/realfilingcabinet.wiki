@@ -10,3 +10,12 @@ Aspect Folders act like portable Essentia Jars, able to store much more essentia
 <img src="https://i.imgur.com/9QpnKm9.png" />
 
 Aspect Cabinets can store Aspect Folders, making it the only way to extract and insert essentia from the folders themselves. The filter for the other filing cabinets can work the same way here, but for essentia (EG: Putting a Phial of Herba Essentia in the item frame filter will let one extract just Herba essentia, if any are available).
+
+### Recipes:
+
+Aspect Folder:
+<img src="https://i.imgur.com/mQnRD7I.png" />
+
+Aspect Cabinet:
+<img src="https://i.imgur.com/ONiOQEx.png" />
+Note: Takes any oredictionaried logs here, not just Birch.
