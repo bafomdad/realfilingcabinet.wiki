@@ -45,3 +45,15 @@ By default, this filing cabinet entity will try to pick up any items or blocks d
 * **Fluid Upgrade**: Will try to slurp up whatever fluids it can store when it is within range.
 
 When idle, the filing cabinet will return to where it was spawned, if it is too far away from it. If the filing cabinet was locked before the life upgrade was applied, it will instead follow the owner around. If one wants to turn them back into regular filing cabinet blocks, use a magnifying glass, and with it in your hand, crouch and leftclick/punch them. If they have an upgrade installed, it will remove that upgrade. Do it once more to really turn them back into a block.
+
+### Smelting Upgrade:
+<img src="https://i.imgur.com/zwN4JkI.png" />
+
+With this upgrade, if the filing cabinet is able to find:
+1. A folder containing an item that can be smelted
+2. A folder containing an item that is the smelting result
+3. A folder containing an item that is either Coal or Charcoal for fuel
+
+When all of these conditions are met, it will start smelting and cooking the items until it runs out of smeltable items or it runs out of fuel. Coal or Charcoal as fuel gives the same amount of smelting time as vanilla furnaces, but smelts twice as many items. More than one item can be smelted in parallel with the others, if the conditions can still be met.
+
+Currently, in version 0.1.51, smelting progress can be seen with The One Probe.
