@@ -8,6 +8,7 @@
 ### Items
 * [Filing Folders](https://github.com/bafomdad/realfilingcabinet/wiki/Filing-Folders)
 * [Magnifying Glass](https://github.com/bafomdad/realfilingcabinet/wiki/Magnifying-Glass)
+* [Suitcase](https://github.com/bafomdad/realfilingcabinet/wiki/Suitcase)
 * [Filter](https://github.com/bafomdad/realfilingcabinet/wiki/Filter)
 * [Keys](https://github.com/bafomdad/realfilingcabinet/wiki/Keys)
 * [Mystery Folder](https://github.com/bafomdad/realfilingcabinet/wiki/Mystery-Folder)
