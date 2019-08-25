@@ -44,6 +44,7 @@ You can add mobs you don't want picked up by the mob folders to a blacklist in t
 Fluid folders can store any fluid that can be placed into the world. To store a fluid, just rightclick one as you would a bucket, and it will store it. You can toggle the placing or taking of fluids from the folder by:
 * (on or before version 0.1.84) shift+leftclicking the air 
 * (on or after version 0.2.0.19) shift+scroll
+
 When Place Mode is OFF, you can take fluids. When it is ON, you cannot take fluids, but you can place whatever fluids you have available, as long as there is enough to fill a bucket (1000mB).
 
 ### NBT Folders:
